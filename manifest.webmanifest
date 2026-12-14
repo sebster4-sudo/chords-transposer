@@ -1,1 +1,14 @@
-{"name":"Chord Transposer","short_name":"Chords","description":"Gitarren-Akkorde mit Capo transponieren & Klaviernoten anzeigen","start_url":"./","display":"standalone","background_color":"#0f172a","theme_color":"#0f172a","lang":"en","scope":"./","orientation":"portrait","icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]}
+{
+  "name": "Chord Transposer",
+  "short_name": "Chords",
+  "description": "Gitarren-Akkorde transponieren & Harmonium-Noten anzeigen",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
